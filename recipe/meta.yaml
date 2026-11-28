@@ -1,4 +1,4 @@
-{% set version = "0.2.5" %}
+{% set version = "0.3.0" %}
 
 package:
   name: peprs
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/peprs/peprs-{{ version }}.tar.gz
-  sha256: b1727273ed32e313b2244b0a96b9dbcaf90041923dfc8522e102c7cfd64da839
+  sha256: 7f86d3f958e1b4509eae1e024fd2628dc4876f42006a31476fd18f59872d1ae6
 
 build:
   entry_points:
@@ -14,7 +14,7 @@ build:
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
     - {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   build:
