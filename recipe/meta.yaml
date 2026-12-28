@@ -1,4 +1,4 @@
-{% set version = "0.3.0" %}
+{% set version = "0.4.0" %}
 
 package:
   name: peprs
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/peprs/peprs-{{ version }}.tar.gz
-  sha256: 7f86d3f958e1b4509eae1e024fd2628dc4876f42006a31476fd18f59872d1ae6
+  sha256: 4f2cad4cb564bc5cb134421f6ed4347cff3dfe9795ebbc04d2f3054560b4f8d6
 
 build:
   entry_points:
